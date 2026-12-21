@@ -1,6 +1,6 @@
 **********ParamOS with GUI**********
 
-This version of ParamOS has a simple and interactive Graphical User Interface (GUI). It was made using Assembly Language (NASM) and C Programming Language. This GUI-based OS shows desktop with window/icons and can minimize/maximize window using mouse cursor.
+This version of ParamOS has a simple and interactive Graphical User Interface (GUI). It was made using Assembly Language and C Programming Language. This GUI-based OS shows desktop with window/icons and can minimize/maximize window using mouse cursor.
 
 Note: I have provided the bootable "paramos.iso" file. You can either run it in VMPlayer/QEMU or create a bootable USB using Rufus and try it on an old PC.
 
