@@ -1,0 +1,16 @@
+brew install i686-elf-gcc
+
+i686-elf-as boot.s -o boot.o 
+
+i686-elf-gcc -c kernel.c -o kernel.o -std=gnu99 -ffreestanding -O2 -Wall -Wextra 
+
+i686-elf-gcc -T linker.ld -o paramos.bin -ffreestanding -O2 -nostdlib boot.o kernel.o -lgcc
+
+# Copy paramos.bin to isodir\boot\
+
+wsl
+sudo apt install -y grub-pc-bin xorriso mtools
+grub-mkrescue -o paramos.iso isodir
+exit
+
+qemu-system-i386 -cdrom paramos.iso -boot d
