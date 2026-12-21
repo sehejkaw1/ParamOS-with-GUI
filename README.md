@@ -6,7 +6,13 @@ Note: I have provided the bootable "paramos.iso" file. You can either run it in 
 
 *****Features*****
 
-Simple Operating System; Simple and Interactive Graphical User Interface (GUI); Displays a Window with Icons; Minimize/Maximize Window using Mouse Cursor
+- Simple Operating System
+
+- Simple and Interactive Graphical User Interface (GUI)
+
+- Displays a Window with Icons
+
+- Minimize/Maximize Window using Mouse Cursor
 
 *****Screenshot*****
 
